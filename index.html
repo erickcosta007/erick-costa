@@ -1,94 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Blog pessoal de Erick sobre tecnologia, criatividade e aprendizado.">
-  <title>Meu Espaço Digital | Erick</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub de Estudos | Erick</title>
+<style>
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#182033;background:#f3f5fb}
+*{box-sizing:border-box}body{margin:0}.top{background:#18264b;color:white;padding:28px max(5vw,20px)}
+.top h1{margin:0 0 6px;font-size:clamp(26px,4vw,38px)}.top p{margin:0;color:#dce5ff}
+main{max-width:1050px;margin:28px auto;padding:0 18px;display:grid;gap:18px;grid-template-columns: minmax(260px, .85fr) 1.4fr}
+.card{background:white;border:1px solid #e1e6f0;border-radius:16px;padding:20px;box-shadow:0 8px 24px #15234b0c}
+h2{margin:0 0 15px;font-size:20px}label{display:block;font-weight:650;font-size:14px;margin:12px 0 5px}
+input,select{width:100%;padding:11px;border:1px solid #ccd4e3;border-radius:9px;font:inherit;background:white}
+button{border:0;border-radius:9px;padding:11px 14px;background:#315bd6;color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e9eefb;color:#23396e}button.danger{background:#fff0f0;color:#a52a2a}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.toolbar input{flex:1;min-width:160px}.toolbar select{width:auto;min-width:140px}
+.item{padding:14px 0;border-top:1px solid #edf0f6;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.item strong{display:block}.muted{color:#69758d;font-size:13px}.item a{color:#315bd6;overflow-wrap:anywhere}
+.timer{font-size:34px;font-weight:800;letter-spacing:1px;margin:10px 0}.empty{padding:30px;text-align:center;color:#78839a}
+footer{text-align:center;padding:10px 20px 30px;color:#6b7690;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <header class="cabecalho">
-    <a class="marca" href="#inicio" aria-label="Ir para o início">Meu Espaço Digital</a>
-    <nav aria-label="Navegação principal">
-      <a href="#inicio">Início</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#postagens">Postagens</a>
-      <a href="#contato">Contato</a>
-    </nav>
-    <button class="btn-tema" id="btnTema" type="button" aria-label="Alternar tema">🌙 Tema</button>
-  </header>
-
-  <main>
-    <section class="destaque" id="inicio">
-      <div class="destaque-conteudo">
-        <p class="etiqueta">TECNOLOGIA • CRIATIVIDADE • APRENDIZADO</p>
-        <h1>Bem-vindo ao meu espaço digital!</h1>
-        <p>Um lugar para compartilhar ideias, descobrir novidades e aprender algo novo todos os dias.</p>
-        <a class="botao" href="#postagens">Explorar postagens</a>
-      </div>
-      <div class="destaque-ilustracao" role="img" aria-label="Ilustração de um computador com elementos digitais">💻</div>
-    </section>
-
-    <section class="secao sobre" id="sobre">
-      <div>
-        <p class="etiqueta">QUEM SOU EU</p>
-        <h2>Sobre este projeto</h2>
-        <p>Meu nome é Erick e este site foi desenvolvido como projeto de aprendizagem de desenvolvimento web. Aqui pratico HTML, CSS e JavaScript, criando uma experiência simples, acessível e responsiva.</p>
-      </div>
-      <div class="cartao-destaque">
-        <span class="icone" aria-hidden="true">🚀</span>
-        <h3>Aprender fazendo</h3>
-        <p>Cada melhoria representa uma nova oportunidade de transformar ideias em soluções digitais.</p>
-      </div>
-    </section>
-
-    <section class="secao" id="postagens">
-      <p class="etiqueta">CONTEÚDO RECENTE</p>
-      <h2>Minhas postagens</h2>
-      <div class="grade-postagens">
-        <article class="postagem">
-          <div class="postagem-imagem imagem-azul" role="img" aria-label="Desenho de um notebook">🖥️</div>
-          <div class="postagem-corpo">
-            <span class="categoria">Tecnologia</span>
-            <h3>O mundo da tecnologia</h3>
-            <p>A tecnologia está presente em nosso cotidiano e transforma a maneira como estudamos, trabalhamos e nos comunicamos.</p>
-            <a href="#contato">Saiba mais</a>
-          </div>
-        </article>
-        <article class="postagem">
-          <div class="postagem-imagem imagem-roxa" role="img" aria-label="Lâmpada representando criatividade">💡</div>
-          <div class="postagem-corpo">
-            <span class="categoria">Criatividade</span>
-            <h3>Ideias que viram projetos</h3>
-            <p>Uma boa ideia pode se tornar um projeto quando existe planejamento, curiosidade e vontade de experimentar.</p>
-            <a href="#contato">Saiba mais</a>
-          </div>
-        </article>
-        <article class="postagem">
-          <div class="postagem-imagem imagem-verde" role="img" aria-label="Livros representando aprendizado">📚</div>
-          <div class="postagem-corpo">
-            <span class="categoria">Aprendizado</span>
-            <h3>Aprender todos os dias</h3>
-            <p>Pequenos passos e prática constante ajudam a desenvolver conhecimentos e alcançar novos objetivos.</p>
-            <a href="#contato">Saiba mais</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="secao chamada" id="contato">
-      <p class="etiqueta">VAMOS CONVERSAR?</p>
-      <h2>Obrigado pela visita!</h2>
-      <p>Este projeto faz parte dos meus estudos de interfaces digitais.</p>
-      <a class="botao" href="mailto:contato@exemplo.com">Enviar mensagem</a>
-    </section>
-  </main>
-
-  <footer class="rodape">
-    <p>© <span id="ano"></span> Meu Espaço Digital — Desenvolvido por Erick.</p>
-    <a href="#inicio">Voltar ao topo ↑</a>
-  </footer>
-</body>
-</html>
+<header class="top"><h1>📚 Hub de Estudos</h1><p>Seus materiais organizados em um só lugar · Projeto de Erick</p></header>
+<main>
+<section class="card">
+<h2>Adicionar material</h2>
+<form id="form">
+<label for="titulo">Nome do material</label><input id="titulo" placeholder="Ex.: Resumo de equações" required>
+<label for="materia">Matéria</label><input id="materia" placeholder="Ex.: Matemática" required>
+<label for="tipo">Tipo</label><select id="tipo"><option>PDF</option><option>Link</option><option>Imagem</option><option>Anotação</option></select>
+<label for="url">Link (opcional)</label><input id="url" type="url" placeholder="https://...">
+<div class="actions"><button type="submit">Salvar material</button></div>
+</form>
+<hr style="border:0;border-top:1px solid #edf0f6;margin:22px 0">
+<h2>Modo foco</h2><p class="muted">Use um ciclo de 25 minutos para estudar sem distrações.</p>
+<div class="timer" id="timer">25:00</div>
+<div class="actions"><button id="start">Iniciar</button><button class="secondary" id="pause">Pausar</button><button class="secondary" id="reset">Reiniciar</button></div>
+</section>
+<section class="card">
+<h2>Minha biblioteca</h2>
+<div class="toolbar"><input id="busca" placeholder="Buscar material..."><select id="filtro"><option value="">Todas as matérias</option></select></div>
+<div id="lista"><div class="empty">Sua biblioteca está vazia. Adicione o primeiro material!</div></div>
+</section>
+</main>
+<footer>Protótipo demonstrativo · Os dados ficam salvos neste navegador.</footer>
+<script>
+const $=s=>document.querySelector(s);
+let materiais=JSON.parse(localStorage.getItem('hubMateriais')||'[]');
+function salvar(){localStorage.setItem('hubMateriais',JSON.stringify(materiais));render()}
+function render(){
+ const filtro=$('#filtro').value, busca=$('#busca').value.toLowerCase();
+ const materias=[...new Set(materiais.map(x=>x.materia))].sort();
+ $('#filtro').innerHTML='<option value="">Todas as matérias</option>'+materias.map(m=>`<option>${esc(m)}</option>`).join('');
+ $('#filtro').value=filtro;
+ const itens=materiais.filter(x=>(!filtro||x.materia===filtro)&&(`${x.titulo} ${x.materia} ${x.tipo}`).toLowerCase().includes(busca));
+ $('#lista').innerHTML=itens.length?itens.map(x=>`<div class="item"><div><strong>${esc(x.titulo)}</strong><span class="muted">${esc(x.materia)} · ${esc(x.tipo)}</span>${x.url?`<br><a href="${esc(x.url)}" target="_blank" rel="noopener">Abrir material ↗</a>`:''}</div><button class="danger" data-del="${x.id}">Excluir</button></div>`).join(''):'<div class="empty">Nenhum material encontrado.</div>';
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('#form').addEventListener('submit',e=>{e.preventDefault();materiais.unshift({id:Date.now(),titulo:$('#titulo').value.trim(),materia:$('#materia').value.trim(),tipo:$('#tipo').value,url:$('#url').value.trim()});e.target.reset();salvar()});
+$('#lista').addEventListener('click',e=>{const id=Number(e.target.dataset.del);if(id){materiais=materiais.filter(x=>x.id!==id);salvar()}});
+$('#busca').addEventListener('input',render);$('#filtro').addEventListener('change',render);
+let restante=1500, intervalo=null;
+function mostrarTempo(){const m=String(Math.floor(restante/60)).padStart(2,'0'),s=String(restante%60).padStart(2,'0');$('#timer').textContent=`${m}:${s}`}
+$('#start').onclick=()=>{if(intervalo)return;intervalo=setInterval(()=>{if(restante>0){restante--;mostrarTempo()}else{clearInterval(intervalo);intervalo=null;alert('Ciclo de foco concluído! Faça uma pausa.')}},1000)};
+$('#pause').onclick=()=>{clearInterval(intervalo);intervalo=null};
+$('#reset').onclick=()=>{clearInterval(intervalo);intervalo=null;restante=1500;mostrarTempo()};
+render();mostrarTempo();
+</script>
+</body></html>

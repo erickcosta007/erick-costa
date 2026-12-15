@@ -1,15 +1,11 @@
-# Projeto — Página web: aprimorando interfaces digitais
+# Projeto Integrador — Hub de Estudos
+**Autor:** Erick Costa da Silva  
+**Unidade:** Inteligência Artificial: mapeando ideias e prototipando soluções
 
-Autoria: Erick
+Este pacote reúne a proposta, pesquisa inicial, persona, protótipo navegável, plano de validação, apresentação e pitch.
 
-## Como executar
-Abra o arquivo `index.html` em um navegador. Os estilos ficam em `css/style.css` e a interação em `js/script.js`.
+## Como abrir
+Abra `prototipo/index.html` em um navegador. Não é necessário instalar nada.
 
-## Recursos implementados
-- Estrutura semântica em HTML;
-- CSS separado, variáveis de tema e Flexbox;
-- Layout responsivo para celular e computador;
-- Alternância entre tema claro e escuro com JavaScript;
-- Cards, efeitos de hover, sombras e transições;
-- Textos alternativos e rótulos acessíveis;
-- Navegação por âncoras e rodapé com ano automático.
+## Observação
+O HTML enviado apresenta a estrutura da unidade e os temas das oito aulas, mas não contém o texto integral dos enunciados de cada “Hora do desafio”. Por isso, este é um projeto integrador completo, elaborado a partir dos temas e objetivos visíveis no material, e não uma transcrição das respostas oficiais da plataforma.
